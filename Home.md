@@ -7,13 +7,13 @@ If there are to be any early versions available to users, what minimum features 
 As people can see on Google Play store even the most successful and popular apps can quickly get competition from copycats.
 
 Things to be done: (not necessarily in this order)
-1) Graphics (drawables in Android java language)
+1) Graphics (drawables in Android java language) / zepher8062 is working on this
   Must not be a straight rip off from other apps/websites
-2) User Interface designing
-3) Learn how to code
+2) User Interface designing / Android Studio is providing much
+3) Learn how to code / alluciam is working on this
 4) Study how an Android app can be sold for money
 5) Later on marketing
-6) Get better ergonomy for work station, my back is giving up on me.
+6) Get better ergonomics for work station, my back is giving up on me. / alluciam set up a new display
 7) Have fun in the process
 8) Fix this awful wiki page
 
